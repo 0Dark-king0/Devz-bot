@@ -1,0 +1,10 @@
+{
+  "repo_link": "https://github.com/YourTeam/GameProject",
+  "inactivity_minutes": 60,
+  "social_prompts": [
+    "فنجان قهوة؟ اذكروا نقطة واحدة أنجزتوها اليوم ☕",
+    "مين عنده سؤال تقني يحتاج حل سريع؟",
+    "اقتراح: جربوا تشغيل المشهد مباشرة لاختباره."
+  ],
+  "social_channels_whitelist": []
+}

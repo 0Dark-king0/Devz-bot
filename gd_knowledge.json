@@ -1,0 +1,21 @@
+{
+  "core_files": [
+    "project.godot",
+    "default_env.tres"
+  ],
+  "common_folders": [
+    "scenes",
+    "scripts",
+    "assets",
+    "audio"
+  ],
+  "common_errors": {
+    "null_instance_call": "Invalid call to function 'X' in base 'null instance' — تأكد أن get_node() رجع قيمة صحيحة أو استعمل onready var.",
+    "missing_scene_script": "Scene has no script attached — تأكد أن المشهد مرتبط ب *.gd script.",
+    "indentation": "GDScript حساس للمسافات — تأكد من تركيب المسافات والتابس."
+  },
+  "quick_tips": [
+    "استخدم 'onready var' لتحميل العقد (nodes).",
+    "اختبر المشهد منفردًا بالضغط F6."
+  ]
+}
